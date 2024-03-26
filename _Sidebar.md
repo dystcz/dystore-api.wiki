@@ -1,18 +1,18 @@
 ## Lunar API
 
-- [About](Home.md)
-- [Compatible packages](Compatible-packages.md)
+- [About](Home)
+- [Compatible packages](Compatible-packages)
 
 ## Documentation
 
 ### Getting started
 
-- [Installation](Installation.md)
-- [Configuration](Configuration.md)
-- [Initial setup](Initial-setup.md)
-- [Upgrade guide](Upgrade-guide.md)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Initial setup](Initial-setup)
+- [Upgrade guide](Upgrade-guide)
 
 ### Reference
 
-- [Addresses](Addresses.md)
-- [Attributes](Attributes.md)
+- [Addresses](Addresses)
+- [Attributes](Attributes)
