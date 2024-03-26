@@ -1,18 +1,16 @@
-## Lunar API
-
 - [About](Home)
 - [Compatible packages](Compatible-packages)
 
-## Documentation
+### Documentation
 
-### Getting started
+#### Getting started
 
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Initial setup](Initial-setup)
 - [Upgrade guide](Upgrade-guide)
 
-### Reference
+#### Reference
 
 - [Addresses](Addresses)
 - [Attributes](Attributes)
