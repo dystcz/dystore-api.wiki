@@ -1,3 +1,5 @@
+### Wiki
+
 - [About](Home)
 - [Compatible packages](Compatible-packages)
 
@@ -14,3 +16,21 @@
 
 - [Addresses](Addresses)
 - [Attributes](Attributes)
+- [Carts](Carts)
+- [Collections](Collections)
+- [Currencies](Currencies)
+- [Customers](Customers)
+- [Orders](Orders)
+- [Payments](Payments)
+- [Products](Products)
+- [Search](Search)
+- [Tags](Tags)
+- [Users](Users)
+
+#### Extending
+
+- [Models](Extending-models)
+- [Policies](Extending-policies)
+- [Schemas](Extending-json-api-schemas)
+- [Resources](Extending-json-api-resources)
+- [Examples](Extending-examples)
